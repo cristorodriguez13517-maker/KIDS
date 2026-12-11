@@ -119,6 +119,7 @@ def get_youtube_videos():
                 "youtube_title": title,
                 "description": snippet.get("description", ""),
                 "published_at": snippet.get("publishedAt", ""),
+                "playlist_position": int(snippet.get("position", len(videos))),
             })
 
         page_token = data.get("nextPageToken")
@@ -126,6 +127,7 @@ def get_youtube_videos():
         if not page_token:
             break
 
+    videos.sort(key=lambda item: item["playlist_position"])
     return videos
 
 
@@ -775,7 +777,7 @@ def main():
 
                 if field == "logo":
                     continue
-                if old_image:
+                if old_image and not entry.get(field):
                     merged[field] = old_image
 
             merged["logo_selection_version"] = 3
