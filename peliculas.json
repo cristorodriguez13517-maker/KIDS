@@ -24,7 +24,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=IvtALbB_SRE",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-02T05:00:47+00:00"
+    "last_tmdb_attempt": "2026-12-02T05:00:47+00:00",
+    "playlist_position": 0
   },
   {
     "youtube_id": "-uErnV3JU8E",
@@ -53,7 +54,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=-uErnV3JU8E",
     "logo_selection_version": 3,
     "last_tmdb_attempt": "2026-12-09T15:00:56+00:00",
-    "next_retry_at": "2026-12-09T19:00:39+00:00"
+    "next_retry_at": "2026-12-09T19:00:39+00:00",
+    "playlist_position": 1
   },
   {
     "youtube_id": "NwUZt8H3UBc",
@@ -81,7 +83,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=NwUZt8H3UBc",
     "last_tmdb_attempt": "2026-11-23T20:37:31+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 2
   },
   {
     "youtube_id": "eAjlfcOKF7k",
@@ -109,7 +112,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=eAjlfcOKF7k",
     "last_tmdb_attempt": "2026-11-23T20:37:33+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 3
   },
   {
     "youtube_id": "rPfT71M58hI",
@@ -136,7 +140,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=rPfT71M58hI",
     "last_tmdb_attempt": "2026-11-23T20:37:37+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 4
   },
   {
     "youtube_id": "jrJIWEC8wj4",
@@ -164,7 +169,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=jrJIWEC8wj4",
     "last_tmdb_attempt": "2026-11-23T20:37:41+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 5
   },
   {
     "youtube_id": "nziJKd-nTNU",
@@ -191,7 +197,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=nziJKd-nTNU",
     "last_tmdb_attempt": "2026-11-23T20:37:45+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 6
   },
   {
     "youtube_id": "re67rJkgrH8",
@@ -218,7 +225,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=re67rJkgrH8",
     "last_tmdb_attempt": "2026-11-23T20:37:48+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 7
   },
   {
     "youtube_id": "nyjOqgeo2ME",
@@ -243,7 +251,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=nyjOqgeo2ME",
     "last_tmdb_attempt": "2026-11-23T20:37:50+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 8
   },
   {
     "youtube_id": "8iSNep164b8",
@@ -269,7 +278,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=8iSNep164b8",
     "last_tmdb_attempt": "2026-11-23T20:37:52+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 9
   },
   {
     "youtube_id": "EgPb0nj0nrI",
@@ -296,7 +306,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=EgPb0nj0nrI",
     "last_tmdb_attempt": "2026-11-23T20:37:55+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 10
   },
   {
     "youtube_id": "egCzKuTUOsU",
@@ -322,7 +333,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=egCzKuTUOsU",
     "last_tmdb_attempt": "2026-11-23T20:37:58+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 11
   },
   {
     "youtube_id": "peAT9Um87mc",
@@ -348,7 +360,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=peAT9Um87mc",
     "last_tmdb_attempt": "2026-11-23T20:38:03+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 12
   },
   {
     "youtube_id": "ZoP_MR4Uo9o",
@@ -374,7 +387,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=ZoP_MR4Uo9o",
     "last_tmdb_attempt": "2026-11-23T20:38:07+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 13
   },
   {
     "youtube_id": "UrIIjKNeyME",
@@ -402,7 +416,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=UrIIjKNeyME",
     "last_tmdb_attempt": "2026-11-23T20:38:11+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 14
   },
   {
     "youtube_id": "wLXXMIISAZ0",
@@ -428,7 +443,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=wLXXMIISAZ0",
     "last_tmdb_attempt": "2026-11-23T20:38:14+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 15
   },
   {
     "youtube_id": "ICMzhRYK1O4",
@@ -456,7 +472,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=ICMzhRYK1O4",
     "last_tmdb_attempt": "2026-11-23T20:38:19+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 16
   },
   {
     "youtube_id": "LtWqLJHCCcw",
@@ -484,7 +501,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=LtWqLJHCCcw",
     "last_tmdb_attempt": "2026-11-23T20:38:23+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 17
   },
   {
     "youtube_id": "_mcnxzsvnMw",
@@ -510,7 +528,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=_mcnxzsvnMw",
     "last_tmdb_attempt": "2026-11-23T20:38:26+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 18
   },
   {
     "youtube_id": "Nxf6Il0iObg",
@@ -536,7 +555,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=Nxf6Il0iObg",
     "last_tmdb_attempt": "2026-11-23T20:38:30+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 19
   },
   {
     "youtube_id": "-lKj533jWvM",
@@ -563,7 +583,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=-lKj533jWvM",
     "last_tmdb_attempt": "2026-11-23T20:38:37+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 20
   },
   {
     "youtube_id": "3GBPWX4qRSI",
@@ -591,7 +612,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=3GBPWX4qRSI",
     "last_tmdb_attempt": "2026-11-23T20:38:42+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 21
   },
   {
     "youtube_id": "Xgebxp-AXL4",
@@ -617,7 +639,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=Xgebxp-AXL4",
     "last_tmdb_attempt": "2026-11-23T20:38:47+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 22
   },
   {
     "youtube_id": "5IOvLjtSvuQ",
@@ -644,7 +667,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=5IOvLjtSvuQ",
     "last_tmdb_attempt": "2026-11-23T20:38:52+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 23
   },
   {
     "youtube_id": "JBhrB3qtANk",
@@ -670,7 +694,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=JBhrB3qtANk",
     "last_tmdb_attempt": "2026-11-23T20:38:58+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 24
   },
   {
     "youtube_id": "D6F4eCvXLX4",
@@ -697,7 +722,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=D6F4eCvXLX4",
     "last_tmdb_attempt": "2026-11-23T20:39:06+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 25
   },
   {
     "youtube_id": "2AcAa78jqJQ",
@@ -725,7 +751,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=2AcAa78jqJQ",
     "last_tmdb_attempt": "2026-11-23T20:39:08+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 26
   },
   {
     "youtube_id": "YlxiK8Y1hUw",
@@ -751,7 +778,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=YlxiK8Y1hUw",
     "last_tmdb_attempt": "2026-11-23T20:39:13+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 27
   },
   {
     "youtube_id": "K759kpleB00",
@@ -778,7 +806,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=K759kpleB00",
     "last_tmdb_attempt": "2026-11-23T20:39:18+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 28
   },
   {
     "youtube_id": "nCfNc7skwWU",
@@ -804,7 +833,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=nCfNc7skwWU",
     "last_tmdb_attempt": "2026-11-23T20:39:22+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 29
   },
   {
     "youtube_id": "tKOWV4wON_o",
@@ -832,7 +862,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=tKOWV4wON_o",
     "last_tmdb_attempt": "2026-11-23T20:39:26+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 30
   },
   {
     "youtube_id": "1gUbKVSv_c4",
@@ -858,7 +889,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=1gUbKVSv_c4",
     "last_tmdb_attempt": "2026-11-23T20:39:29+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 31
   },
   {
     "youtube_id": "lOcoU32t3Hs",
@@ -885,7 +917,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=lOcoU32t3Hs",
     "last_tmdb_attempt": "2026-11-23T20:39:33+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 32
   },
   {
     "youtube_id": "GAg556eI9iY",
@@ -911,7 +944,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=GAg556eI9iY",
     "last_tmdb_attempt": "2026-11-23T20:39:38+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 33
   },
   {
     "youtube_id": "Bc7816lbz48",
@@ -938,7 +972,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=Bc7816lbz48",
     "last_tmdb_attempt": "2026-11-23T20:39:41+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 34
   },
   {
     "youtube_id": "ZbVyZWMWfdc",
@@ -967,7 +1002,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=ZbVyZWMWfdc",
     "last_tmdb_attempt": "2026-11-23T20:39:51+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 35
   },
   {
     "youtube_id": "noXJ8HHlACA",
@@ -995,7 +1031,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=noXJ8HHlACA",
     "last_tmdb_attempt": "2026-11-23T20:39:57+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 36
   },
   {
     "youtube_id": "dwlnImhVif8",
@@ -1023,7 +1060,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=dwlnImhVif8",
     "last_tmdb_attempt": "2026-11-23T20:40:03+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 37
   },
   {
     "youtube_id": "zYzmLZ5CX0U",
@@ -1050,7 +1088,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=zYzmLZ5CX0U",
     "last_tmdb_attempt": "2026-11-23T20:40:12+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 38
   },
   {
     "youtube_id": "pGLcEsXok0Q",
@@ -1076,7 +1115,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=pGLcEsXok0Q",
     "last_tmdb_attempt": "2026-11-23T20:40:17+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 39
   },
   {
     "youtube_id": "oDnuLOzUSos",
@@ -1104,7 +1144,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=oDnuLOzUSos",
     "last_tmdb_attempt": "2026-11-23T20:40:22+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 40
   },
   {
     "youtube_id": "im-fHqC4aBY",
@@ -1132,7 +1173,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=im-fHqC4aBY",
     "last_tmdb_attempt": "2026-11-23T20:40:25+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 41
   },
   {
     "youtube_id": "f4GkGkEzw8U",
@@ -1159,7 +1201,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=f4GkGkEzw8U",
     "last_tmdb_attempt": "2026-11-23T20:40:27+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 42
   },
   {
     "youtube_id": "8f5g8DuUdcg",
@@ -1185,7 +1228,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=8f5g8DuUdcg",
     "last_tmdb_attempt": "2026-11-23T20:40:31+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 43
   },
   {
     "youtube_id": "rNMSUjAMn0U",
@@ -1211,7 +1255,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=rNMSUjAMn0U",
     "last_tmdb_attempt": "2026-11-23T20:40:36+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 44
   },
   {
     "youtube_id": "Aj4RoA-n43E",
@@ -1238,7 +1283,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=Aj4RoA-n43E",
     "last_tmdb_attempt": "2026-11-23T20:40:41+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 45
   },
   {
     "youtube_id": "NzJc5UIuhCA",
@@ -1265,7 +1311,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=NzJc5UIuhCA",
     "last_tmdb_attempt": "2026-11-23T20:40:45+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 46
   },
   {
     "youtube_id": "ci1XaUsKdpw",
@@ -1292,7 +1339,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=ci1XaUsKdpw",
     "last_tmdb_attempt": "2026-11-23T20:40:50+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 47
   },
   {
     "youtube_id": "hjlpxTBSmYI",
@@ -1317,7 +1365,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=hjlpxTBSmYI",
     "last_tmdb_attempt": "2026-11-23T20:40:58+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 48
   },
   {
     "youtube_id": "LvtNqW76E_A",
@@ -1343,7 +1392,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=LvtNqW76E_A",
     "last_tmdb_attempt": "2026-11-23T20:41:02+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 49
   },
   {
     "youtube_id": "Un7dM3f8zTQ",
@@ -1370,7 +1420,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=Un7dM3f8zTQ",
     "last_tmdb_attempt": "2026-11-23T20:41:09+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 50
   },
   {
     "youtube_id": "fPGrwOXJlcQ",
@@ -1397,7 +1448,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=fPGrwOXJlcQ",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:00:47+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:00:47+00:00",
+    "playlist_position": 51
   },
   {
     "youtube_id": "TTms1fZF2JM",
@@ -1425,7 +1477,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=TTms1fZF2JM",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:00:54+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:00:54+00:00",
+    "playlist_position": 52
   },
   {
     "youtube_id": "bX9NXOFZoiY",
@@ -1450,7 +1503,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=bX9NXOFZoiY",
     "last_tmdb_attempt": "2026-11-23T20:41:24+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 53
   },
   {
     "youtube_id": "Udtqm7p0HCw",
@@ -1478,7 +1532,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=Udtqm7p0HCw",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:00:56+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:00:56+00:00",
+    "playlist_position": 54
   },
   {
     "youtube_id": "elSW-Mnw_-Q",
@@ -1505,7 +1560,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=elSW-Mnw_-Q",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:01+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:01+00:00",
+    "playlist_position": 55
   },
   {
     "youtube_id": "QrmsfBQpv_Y",
@@ -1531,7 +1587,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=QrmsfBQpv_Y",
     "last_tmdb_attempt": "2026-11-23T20:41:39+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 56
   },
   {
     "youtube_id": "wmdMUOyR6Lw",
@@ -1558,7 +1615,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=wmdMUOyR6Lw",
     "last_tmdb_attempt": "2026-11-23T20:41:42+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 57
   },
   {
     "youtube_id": "tPxAIL6jrWA",
@@ -1585,7 +1643,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=tPxAIL6jrWA",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:05+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:05+00:00",
+    "playlist_position": 58
   },
   {
     "youtube_id": "2rVu_kcnxOI",
@@ -1613,7 +1672,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=2rVu_kcnxOI",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:11+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:11+00:00",
+    "playlist_position": 59
   },
   {
     "youtube_id": "5sHSKpme4wY",
@@ -1640,7 +1700,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=5sHSKpme4wY",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:16+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:16+00:00",
+    "playlist_position": 60
   },
   {
     "youtube_id": "rH4Wd8RmTSI",
@@ -1668,7 +1729,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=rH4Wd8RmTSI",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:22+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:22+00:00",
+    "playlist_position": 61
   },
   {
     "youtube_id": "w7WwURqtp08",
@@ -1696,7 +1758,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=w7WwURqtp08",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:29+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:29+00:00",
+    "playlist_position": 62
   },
   {
     "youtube_id": "N8dIoIvfuCk",
@@ -1724,7 +1787,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=N8dIoIvfuCk",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:33+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:33+00:00",
+    "playlist_position": 63
   },
   {
     "youtube_id": "eF3sPazUK_A",
@@ -1750,7 +1814,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=eF3sPazUK_A",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:36+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:36+00:00",
+    "playlist_position": 64
   },
   {
     "youtube_id": "T6vL-r19HY4",
@@ -1777,7 +1842,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=T6vL-r19HY4",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:40+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:40+00:00",
+    "playlist_position": 65
   },
   {
     "youtube_id": "DDbE-mXyTqc",
@@ -1803,7 +1869,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=DDbE-mXyTqc",
     "last_tmdb_attempt": "2026-11-23T20:42:28+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 66
   },
   {
     "youtube_id": "hpAtr9NXtxk",
@@ -1830,7 +1897,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=hpAtr9NXtxk",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:44+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:44+00:00",
+    "playlist_position": 67
   },
   {
     "youtube_id": "ME0XZ0gK_9U",
@@ -1858,7 +1926,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=ME0XZ0gK_9U",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:51+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:51+00:00",
+    "playlist_position": 68
   },
   {
     "youtube_id": "H69Tub4-OR4",
@@ -1886,7 +1955,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=H69Tub4-OR4",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:01:55+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:01:55+00:00",
+    "playlist_position": 69
   },
   {
     "youtube_id": "8LyhgM3McMY",
@@ -1914,7 +1984,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=8LyhgM3McMY",
     "last_tmdb_attempt": "2026-11-23T20:42:48+00:00",
     "next_retry_at": "2026-10-29T15:21:51+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 70
   },
   {
     "youtube_id": "9RiFds33AiQ",
@@ -1941,7 +2012,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=9RiFds33AiQ",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:04+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:04+00:00",
+    "playlist_position": 71
   },
   {
     "youtube_id": "C5TEBsR0JSA",
@@ -1969,7 +2041,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=C5TEBsR0JSA",
     "last_tmdb_attempt": "2026-11-23T20:43:01+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 72
   },
   {
     "youtube_id": "zXzpd8BA10Q",
@@ -1997,7 +2070,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=zXzpd8BA10Q",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:10+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:10+00:00",
+    "playlist_position": 73
   },
   {
     "youtube_id": "TW7ZBYoPobA",
@@ -2024,7 +2098,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=TW7ZBYoPobA",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:14+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:14+00:00",
+    "playlist_position": 74
   },
   {
     "youtube_id": "A5fC9Gx0D3w",
@@ -2052,7 +2127,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=A5fC9Gx0D3w",
     "last_tmdb_attempt": "2026-11-23T20:43:16+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 75
   },
   {
     "youtube_id": "kr4Xs6OkI4s",
@@ -2078,7 +2154,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=kr4Xs6OkI4s",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:18+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:18+00:00",
+    "playlist_position": 76
   },
   {
     "youtube_id": "C41eXva5FUw",
@@ -2105,7 +2182,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=C41eXva5FUw",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:25+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:25+00:00",
+    "playlist_position": 77
   },
   {
     "youtube_id": "XebKMjpCTpU",
@@ -2132,7 +2210,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=XebKMjpCTpU",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:30+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:30+00:00",
+    "playlist_position": 78
   },
   {
     "youtube_id": "sys2ODg1cyA",
@@ -2161,7 +2240,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=sys2ODg1cyA",
     "last_tmdb_attempt": "2026-11-23T20:43:39+00:00",
     "next_retry_at": "2026-10-30T00:51:48+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 79
   },
   {
     "youtube_id": "lEH16tUosrY",
@@ -2189,7 +2269,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=lEH16tUosrY",
     "last_tmdb_attempt": "2026-11-23T20:43:42+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 80
   },
   {
     "youtube_id": "G0ti81_T68w",
@@ -2216,7 +2297,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=G0ti81_T68w",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:36+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:36+00:00",
+    "playlist_position": 81
   },
   {
     "youtube_id": "VReSISFDuLY",
@@ -2244,7 +2326,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=VReSISFDuLY",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:40+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:40+00:00",
+    "playlist_position": 82
   },
   {
     "youtube_id": "3EBZAbgTDNI",
@@ -2272,7 +2355,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=3EBZAbgTDNI",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:44+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:44+00:00",
+    "playlist_position": 83
   },
   {
     "youtube_id": "5jeoHaragL0",
@@ -2299,7 +2383,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=5jeoHaragL0",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:50+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:50+00:00",
+    "playlist_position": 84
   },
   {
     "youtube_id": "8R9w9j2AySU",
@@ -2326,7 +2411,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=8R9w9j2AySU",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:54+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:54+00:00",
+    "playlist_position": 85
   },
   {
     "youtube_id": "O-bBz1p06Sw",
@@ -2353,7 +2439,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=O-bBz1p06Sw",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:02:58+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:02:58+00:00",
+    "playlist_position": 86
   },
   {
     "youtube_id": "V5pY2dYU1nU",
@@ -2380,7 +2467,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=V5pY2dYU1nU",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:03:02+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:03:02+00:00",
+    "playlist_position": 87
   },
   {
     "youtube_id": "MICbducuVAg",
@@ -2407,7 +2495,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=MICbducuVAg",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:03:06+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:03:06+00:00",
+    "playlist_position": 88
   },
   {
     "youtube_id": "L-jWCiyi85A",
@@ -2434,7 +2523,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=L-jWCiyi85A",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:03:08+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:03:08+00:00",
+    "playlist_position": 89
   },
   {
     "youtube_id": "UErJpjUJBwk",
@@ -2462,7 +2552,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=UErJpjUJBwk",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:03:12+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:03:12+00:00",
+    "playlist_position": 90
   },
   {
     "youtube_id": "As08eav83UU",
@@ -2489,7 +2580,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=As08eav83UU",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:03:20+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:03:20+00:00",
+    "playlist_position": 91
   },
   {
     "youtube_id": "wDtx5DwYUT4",
@@ -2516,7 +2608,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=wDtx5DwYUT4",
     "last_tmdb_attempt": "2026-11-23T20:44:40+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 92
   },
   {
     "youtube_id": "KFJdhZ7GfWU",
@@ -2543,7 +2636,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=KFJdhZ7GfWU",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:03:24+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:03:24+00:00",
+    "playlist_position": 93
   },
   {
     "youtube_id": "yviqdiOaZ-o",
@@ -2572,7 +2666,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=yviqdiOaZ-o",
     "last_tmdb_attempt": "2026-11-23T20:44:48+00:00",
     "next_retry_at": "2026-10-30T00:51:50+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 94
   },
   {
     "youtube_id": "5M-isGCAr8Y",
@@ -2600,7 +2695,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=5M-isGCAr8Y",
     "last_tmdb_attempt": "2026-11-23T20:44:53+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 95
   },
   {
     "youtube_id": "68quSoPjF_8",
@@ -2627,7 +2723,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=68quSoPjF_8",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:03:28+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:03:28+00:00",
+    "playlist_position": 96
   },
   {
     "youtube_id": "62sCaXP1yYI",
@@ -2655,7 +2752,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=62sCaXP1yYI",
     "logo_selection_version": 3,
-    "last_tmdb_attempt": "2026-12-04T00:03:33+00:00"
+    "last_tmdb_attempt": "2026-12-04T00:03:33+00:00",
+    "playlist_position": 97
   },
   {
     "youtube_id": "oH0HcAsTGh0",
@@ -2682,7 +2780,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=oH0HcAsTGh0",
     "last_tmdb_attempt": "2026-11-23T20:45:07+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 98
   },
   {
     "youtube_id": "0D0UM2eDdQo",
@@ -2708,7 +2807,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=0D0UM2eDdQo",
     "last_tmdb_attempt": "2026-11-23T20:45:14+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 99
   },
   {
     "youtube_id": "Nz92HCmv2yk",
@@ -2734,7 +2834,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=Nz92HCmv2yk",
     "last_tmdb_attempt": "2026-11-23T20:45:20+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 100
   },
   {
     "youtube_id": "tfhQLfgHbI8",
@@ -2761,7 +2862,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=tfhQLfgHbI8",
     "last_tmdb_attempt": "2026-11-23T20:45:24+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 101
   },
   {
     "youtube_id": "_TS6wmrw_No",
@@ -2788,7 +2890,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=_TS6wmrw_No",
     "last_tmdb_attempt": "2026-11-23T20:45:29+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 102
   },
   {
     "youtube_id": "P5wUItLqM0A",
@@ -2816,7 +2919,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=P5wUItLqM0A",
     "last_tmdb_attempt": "2026-11-23T20:45:32+00:00",
     "next_retry_at": "2026-10-30T13:25:31+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 103
   },
   {
     "youtube_id": "Gbftdo2CLAQ",
@@ -2844,7 +2948,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=Gbftdo2CLAQ",
     "last_tmdb_attempt": "2026-11-23T20:45:35+00:00",
     "next_retry_at": "2026-10-30T13:25:31+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 104
   },
   {
     "youtube_id": "5GfNqmA-K4s",
@@ -2872,7 +2977,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=5GfNqmA-K4s",
     "last_tmdb_attempt": "2026-11-23T20:45:39+00:00",
     "next_retry_at": "2026-10-30T13:25:32+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 105
   },
   {
     "youtube_id": "SL6tfjFfvWs",
@@ -2900,7 +3006,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=SL6tfjFfvWs",
     "last_tmdb_attempt": "2026-11-23T20:45:45+00:00",
     "next_retry_at": "2026-10-30T13:25:33+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 106
   },
   {
     "youtube_id": "Oi8ulPyOx3U",
@@ -2930,7 +3037,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=Oi8ulPyOx3U",
     "last_tmdb_attempt": "2026-11-23T20:45:49+00:00",
     "next_retry_at": "2026-10-30T13:25:34+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 107
   },
   {
     "youtube_id": "RgzPMS9NOrk",
@@ -2958,7 +3066,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=RgzPMS9NOrk",
     "last_tmdb_attempt": "2026-11-23T20:45:55+00:00",
     "next_retry_at": "2026-10-30T13:25:35+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 108
   },
   {
     "youtube_id": "6-sqM0L-fbc",
@@ -2986,7 +3095,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=6-sqM0L-fbc",
     "last_tmdb_attempt": "2026-11-23T20:46:03+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 109
   },
   {
     "youtube_id": "RQmXeqqxgSU",
@@ -3014,7 +3124,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=RQmXeqqxgSU",
     "last_tmdb_attempt": "2026-11-23T20:46:07+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 110
   },
   {
     "youtube_id": "l-w1Fx0QnvY",
@@ -3043,7 +3154,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=l-w1Fx0QnvY",
     "last_tmdb_attempt": "2026-11-23T20:46:11+00:00",
     "next_retry_at": "2026-10-31T02:25:27+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 111
   },
   {
     "youtube_id": "7uhVRZL-C_s",
@@ -3071,7 +3183,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=7uhVRZL-C_s",
     "last_tmdb_attempt": "2026-11-23T20:46:16+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 112
   },
   {
     "youtube_id": "jXS_3rK4J7M",
@@ -3101,7 +3214,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=jXS_3rK4J7M",
     "last_tmdb_attempt": "2026-11-23T20:46:27+00:00",
     "next_retry_at": "2026-10-31T02:25:28+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 113
   },
   {
     "youtube_id": "fN9O0ebTk30",
@@ -3127,7 +3241,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=fN9O0ebTk30",
     "last_tmdb_attempt": "2026-11-23T20:46:31+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 114
   },
   {
     "youtube_id": "L-m1_DWGdD0",
@@ -3155,7 +3270,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=L-m1_DWGdD0",
     "last_tmdb_attempt": "2026-11-23T20:46:37+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 115
   },
   {
     "youtube_id": "wcc0VmhpeEs",
@@ -3182,7 +3298,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=wcc0VmhpeEs",
     "last_tmdb_attempt": "2026-11-23T20:46:41+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 116
   },
   {
     "youtube_id": "o2RN_vPRpf4",
@@ -3209,7 +3326,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=o2RN_vPRpf4",
     "last_tmdb_attempt": "2026-11-23T20:46:46+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 117
   },
   {
     "youtube_id": "Vl4zjOSwivI",
@@ -3237,7 +3355,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=Vl4zjOSwivI",
     "last_tmdb_attempt": "2026-11-23T20:46:53+00:00",
     "next_retry_at": "2026-10-31T02:25:29+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 118
   },
   {
     "youtube_id": "iUaCzbhJjX0",
@@ -3264,7 +3383,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=iUaCzbhJjX0",
     "last_tmdb_attempt": "2026-11-23T20:46:58+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 119
   },
   {
     "youtube_id": "LhIJESK-QiU",
@@ -3294,7 +3414,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=LhIJESK-QiU",
     "last_tmdb_attempt": "2026-11-23T20:47:05+00:00",
     "next_retry_at": "2026-10-31T02:25:29+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 120
   },
   {
     "youtube_id": "nWDmSbHzIdo",
@@ -3323,7 +3444,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=nWDmSbHzIdo",
     "last_tmdb_attempt": "2026-11-23T20:47:09+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 121
   },
   {
     "youtube_id": "BOjiObddgAs",
@@ -3349,7 +3471,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=BOjiObddgAs",
     "last_tmdb_attempt": "2026-11-23T20:47:13+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 122
   },
   {
     "youtube_id": "m06-3hzVxEA",
@@ -3377,7 +3500,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=m06-3hzVxEA",
     "last_tmdb_attempt": "2026-11-23T20:47:17+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 123
   },
   {
     "youtube_id": "PMqWVHSiHvo",
@@ -3404,7 +3528,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=PMqWVHSiHvo",
     "last_tmdb_attempt": "2026-11-23T20:47:20+00:00",
     "next_retry_at": "2026-10-31T02:25:30+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 124
   },
   {
     "youtube_id": "Z7CnR10nsWs",
@@ -3431,7 +3556,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=Z7CnR10nsWs",
     "last_tmdb_attempt": "2026-11-23T20:47:24+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 125
   },
   {
     "youtube_id": "8nRkcisD6Nw",
@@ -3460,7 +3586,8 @@
     "youtube_url": "https://www.youtube.com/watch?v=8nRkcisD6Nw",
     "last_tmdb_attempt": "2026-11-23T20:47:27+00:00",
     "next_retry_at": "2026-10-31T02:25:31+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 126
   },
   {
     "youtube_id": "dNBmUdZfkQ4",
@@ -3486,7 +3613,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=dNBmUdZfkQ4",
     "last_tmdb_attempt": "2026-11-23T20:47:29+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 127
   },
   {
     "youtube_id": "x3GOo988XTM",
@@ -3514,7 +3642,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=x3GOo988XTM",
     "last_tmdb_attempt": "2026-11-23T20:47:31+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 128
   },
   {
     "youtube_id": "mGJAdUHX-s8",
@@ -3540,7 +3669,8 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=mGJAdUHX-s8",
     "last_tmdb_attempt": "2026-11-23T20:47:35+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 129
   },
   {
     "youtube_id": "1IgrHjCU2PQ",
@@ -3567,6 +3697,7 @@
     "match_status": "encontrada",
     "youtube_url": "https://www.youtube.com/watch?v=1IgrHjCU2PQ",
     "last_tmdb_attempt": "2026-11-23T20:47:37+00:00",
-    "logo_selection_version": 3
+    "logo_selection_version": 3,
+    "playlist_position": 130
   }
 ]
