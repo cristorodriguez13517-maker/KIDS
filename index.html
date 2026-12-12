@@ -936,7 +936,7 @@ function filterMovies() {
             card.dataset.overview
         ].join(' '));
 
-        const matches = query.length ? query.every(word => (searchableText || text).includes(word))  : (!searchInput.classList.contains('active') || index < getColumns());
+        const matches = query.length ? query.every(word => text.includes(word))  : (!searchInput.classList.contains('active') || index < getColumns());
         card.hidden = !matches;
         if (matches) {
             card.style.removeProperty('display');
